@@ -1,7 +1,10 @@
 # Facts
 **Type:** Public class
+
 **Purpose:** Constructor for a `RooImage` that takes in an image in the format of an OpenCV `Mat` object.
+
 **Interface implemented/superclass:** RooImage
+
 **Availability:** Since Initial Release
 
 # Methods
