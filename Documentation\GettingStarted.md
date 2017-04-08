@@ -1,3 +1,3 @@
 ## Getting Started...
 
-**Notice**: this wiki is still under very, very active editing process and is by no means complete. You are welcomed to contribute if you see any errors or want to make any perfections. On the other hand, we apologize for the inconvenience it might bring with our rapidly changing (and renaming) of pages, their contents, and the overall wiki organization during this period. If you would like to see a stable documentation, please come back a few weeks (even a few months) later. (Posted on 4/1/2017)
+**Please note**: This wiki is still very much under development and is by no means complete. Please feel free to contribute any corrections or improvements. We apologize for the unfinished and rapidly-changing state of the Wiki. If you are looking to find stable documentation, please come back in a few weeks (or perhaps a few months). (Posted on 4/1/2017)
