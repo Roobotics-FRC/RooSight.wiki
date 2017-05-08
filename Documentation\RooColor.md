@@ -8,37 +8,25 @@
 **Availability**: Since Initial Release
 
 # Methods
+## `Roocolor(int r, int g, int b)` Constructor (Takes in integer values)
+**Arguments**: `int r` - R channel color, `int g` - G channel color, `int b` - B channel color. (Takes in RGB)
 ```
-public class RooColor {
-    private Scalar scalar;
-    private Color color = null;
-
-    private RooColor(Scalar scalar, Color color) {
-        this(scalar);
-        this.color = color;
-    }
-
-    private RooColor(Scalar scalar) {
-        this.scalar = scalar;
-    }
-
     public RooColor(int r, int g, int b) {
-        this(new Scalar(b, g, r, 0));
-    }
-
-    public RooColor(Color color) {
-        this(color.getRed(), color.getGreen(), color.getBlue());
-    }
-
-    public Color toColor() {
-        if (color != null) {
-            color = new Color((int) scalar.val[0], (int) scalar.val[1], (int) scalar.val[2]);
-        }
-        return color;
-    }
-
-    public Scalar getScalar() {
-        return scalar;
-    }
-}
 ```
+## `RoolColor(Color color)` Constructor (Takes in a `Color` type)
+**Argument**: `Color color` - a Color type.
+```
+    public RooColor(Color color)
+```
+## `toColor()` Casts to `Color` type
+**Returns**: Returns the currrent `RooColor` to `Color` type.
+```
+    public Color toColor()
+```
+## `getScalar()` Gets `Scalar` value
+**Returns**: Returns the scalar value contained in the current instance.
+```
+    public Scalar getScalar()
+```
+
+<hr>
