@@ -12,7 +12,7 @@
 # Methods
 
 ## `RooCamera()` Constructor
-Argument: `int no` - Camera's assigned number in `/dev`, e.g. `/dev/cam0` has number `0`.
+**Argument**: `int no` - Camera's assigned number in `/dev`, e.g. `/dev/cam0` has number `0`.
 ```
     /**
      * RooCamera()
@@ -68,3 +68,4 @@ The destructor calls `close()` in case the user didn't call `close()`.
      */
     public void finalize()
 ```
+<hr>
