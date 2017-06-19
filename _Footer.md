@@ -1,1 +1,1 @@
-Copyright &copy; 2016-2017 AFS Roobotics and the RooSight authors. <br>
+Copyright &copy; 2017 AFS RooBotics and the RooSight authors. <br>
